@@ -4,6 +4,7 @@ CreateDir $HOME/.config/cairo-dock/themes/personal-custom/icons '' $USER $USER
 CreateDir $HOME/.config/cinnamon/spices/Cinnamenu@json '' $USER $USER
 CreateDir $HOME/.config/cinnamon/spices/expo@cinnamon.org '' $USER $USER
 CreateDir $HOME/.config/cinnamon/spices/favorites@cinnamon.org '' $USER $USER
+CreateDir $HOME/.config/cinnamon/spices/panel-launchers@cinnamon.org '' $USER $USER
 CreateDir $HOME/.config/cinnamon/spices/settings-example@cinnamon.org '' $USER $USER
 CreateDir $HOME/.config/obs-studio/basic/profiles/personal '' $USER $USER
 CreateDir $HOME/.config/obs-studio/basic/scenes '' $USER $USER
@@ -16,14 +17,16 @@ CopyFileTo /homedots/.bash_profile $HOME/.bash_profile '' $USER $USER
 CopyFileTo /homedots/.bashrc $HOME/.bashrc '' $USER $USER
 CopyFileTo /homedots/.claude/settings.json $HOME/.claude/settings.json '' $USER $USER
 CopyFileTo /homedots/.config/autostart/cairo-dock.desktop $HOME/.config/autostart/cairo-dock.desktop '' $USER $USER
+CopyFileTo /homedots/.config/autostart/cairo-dock.desktop $HOME/.config/autostart/cairo-dock.desktop '' $USER $USER
 CopyFileTo /homedots/.config/autostart/com.github.wwmm.easyeffects.desktop $HOME/.config/autostart/com.github.wwmm.easyeffects.desktop '' $USER $USER
 CopyFileTo /homedots/.config/autostart/conky-1.desktop $HOME/.config/autostart/conky-1.desktop '' $USER $USER
 CopyFileTo /homedots/.config/autostart/firefox-developer-edition.desktop $HOME/.config/autostart/firefox-developer-edition.desktop '' $USER $USER
-CopyFileTo /homedots/.config/autostart/proton-pass.desktop $HOME/.config/autostart/proton-pass.desktop '' $USER $USER
+CopyFileTo /homedots/.config/autostart/kando.desktop $HOME/.config/autostart/kando.desktop '' $USER $USER
+CopyFileTo /homedots/.config/autostart/proton.vpn.app.gtk.desktop $HOME/.config/autostart/proton.vpn.app.gtk.desktop '' $USER $USER
 CopyFileTo /homedots/.config/autostart/proton.vpn.app.gtk.desktop $HOME/.config/autostart/proton.vpn.app.gtk.desktop '' $USER $USER
 CopyFileTo /homedots/.config/autostart/zeitgeist-datahub.desktop $HOME/.config/autostart/zeitgeist-datahub.desktop '' $USER $USER
-CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/cairo-dock-simple.conf $HOME/.config/cairo-dock/themes/personal-custom/cairo-dock-simple.conf '' $USER $USER
 CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/cairo-dock.conf $HOME/.config/cairo-dock/themes/personal-custom/cairo-dock.conf '' $USER $USER
+CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/cairo-dock-simple.conf $HOME/.config/cairo-dock/themes/personal-custom/cairo-dock-simple.conf '' $USER $USER
 CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/images/active.png $HOME/.config/cairo-dock/themes/personal-custom/images/active.png '' $USER $USER
 CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/images/bg.svg $HOME/.config/cairo-dock/themes/personal-custom/images/bg.svg '' $USER $USER
 CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/images/indicator.png $HOME/.config/cairo-dock/themes/personal-custom/images/indicator.png '' $USER $USER
@@ -53,18 +56,19 @@ CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/plug-ins/stack/st
 CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/plug-ins/switcher/switcher.conf $HOME/.config/cairo-dock/themes/personal-custom/plug-ins/switcher/switcher.conf 755 $USER $USER
 CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/preview $HOME/.config/cairo-dock/themes/personal-custom/preview 755 $USER $USER
 CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/readme $HOME/.config/cairo-dock/themes/personal-custom/readme 755 $USER $USER
-CopyFileTo /homedots/.config/cinnamon/spices/betterlock/betterlock.json $HOME/.config/cinnamon/spices/betterlock/betterlock.json '' $USER $USER
+CopyFileTo /homedots/.config/cinnamon/spices/betterlock/betterlock.json $HOME/.config/cinnamon/spices/betterlock/betterlock.json 640 $USER $USER
 CopyFileTo /homedots/.config/cinnamon/spices/bluetooth-battery@zamszowy/15.json $HOME/.config/cinnamon/spices/bluetooth-battery@zamszowy/15.json '' $USER $USER
 CopyFileTo /homedots/.config/cinnamon/spices/calendar@cinnamon.org/13.json $HOME/.config/cinnamon/spices/calendar@cinnamon.org/13.json '' $USER $USER
 CopyFileTo /homedots/.config/cinnamon/spices/cornerbar@cinnamon.org/14.json $HOME/.config/cinnamon/spices/cornerbar@cinnamon.org/14.json '' $USER $USER
 CopyFileTo /homedots/.config/cinnamon/spices/grouped-window-list@cinnamon.org/2.json $HOME/.config/cinnamon/spices/grouped-window-list@cinnamon.org/2.json '' $USER $USER
+CopyFileTo /homedots/.config/cinnamon/spices/inhibit@cinnamon.org/21.json $HOME/.config/cinnamon/spices/inhibit@cinnamon.org/21.json '' $USER $USER
 CopyFileTo /homedots/.config/cinnamon/spices/inhibit@cinnamon.org/inhibit@cinnamon.org.json $HOME/.config/cinnamon/spices/inhibit@cinnamon.org/inhibit@cinnamon.org.json '' $USER $USER
-CopyFileTo /homedots/.config/cinnamon/spices/menu@cinnamon.org/23.json $HOME/.config/cinnamon/spices/menu@cinnamon.org/23.json '' $USER $USER
+CopyFileTo /homedots/.config/cinnamon/spices/menu@cinnamon.org/23.json $HOME/.config/cinnamon/spices/menu@cinnamon.org/23.json 640 $USER $USER
 CopyFileTo /homedots/.config/cinnamon/spices/network@cinnamon.org/network@cinnamon.org.json $HOME/.config/cinnamon/spices/network@cinnamon.org/network@cinnamon.org.json '' $USER $USER
 CopyFileTo /homedots/.config/cinnamon/spices/notifications@cinnamon.org/notifications@cinnamon.org.json $HOME/.config/cinnamon/spices/notifications@cinnamon.org/notifications@cinnamon.org.json '' $USER $USER
-CopyFileTo /homedots/.config/cinnamon/spices/panel-launchers@cinnamon.org/37.json $HOME/.config/cinnamon/spices/panel-launchers@cinnamon.org/37.json '' $USER $USER
 CopyFileTo /homedots/.config/cinnamon/spices/power@cinnamon.org/power@cinnamon.org.json $HOME/.config/cinnamon/spices/power@cinnamon.org/power@cinnamon.org.json '' $USER $USER
 CopyFileTo /homedots/.config/cinnamon/spices/printers@cinnamon.org/6.json $HOME/.config/cinnamon/spices/printers@cinnamon.org/6.json '' $USER $USER
+CopyFileTo /homedots/.config/cinnamon/spices/sound@cinnamon.org/34.json $HOME/.config/cinnamon/spices/sound@cinnamon.org/34.json '' $USER $USER
 CopyFileTo /homedots/.config/cinnamon/spices/sound@cinnamon.org/sound@cinnamon.org.json $HOME/.config/cinnamon/spices/sound@cinnamon.org/sound@cinnamon.org.json '' $USER $USER
 CopyFileTo /homedots/.config/cinnamon/spices/weather@mockturtl/19.json $HOME/.config/cinnamon/spices/weather@mockturtl/19.json '' $USER $USER
 CopyFileTo /homedots/.config/cinnamon/spices/workspace-switcher@cinnamon.org/20.json $HOME/.config/cinnamon/spices/workspace-switcher@cinnamon.org/20.json '' $USER $USER

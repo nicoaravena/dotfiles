@@ -7,7 +7,7 @@
         "type": "switch",
         "default": true,
         "description": "Show num lock indicator",
-        "value": true
+        "value": false
     },
     "show-caps-lock-indicator": {
         "type": "switch",
@@ -19,7 +19,7 @@
         "type": "switch",
         "default": false,
         "description": "Show scr lock indicator",
-        "value": true
+        "value": false
     },
     "hide-inactive-indicators": {
         "type": "switch",
@@ -31,7 +31,7 @@
         "type": "switch",
         "default": true,
         "description": "Toggle state when clicked",
-        "value": true
+        "value": false
     },
     "section2": {
         "type": "section",

@@ -1,0 +1,20 @@
+[Desktop Entry]
+Name=Kando
+Comment=The Cross-Platform Pie Menu
+GenericName=Pie Menu
+Exec=kando %U
+Icon=kando
+Type=Application
+StartupNotify=true
+Categories=Utility;
+Name[en_US]=Kando
+Exec[en_US]=kando %U
+Comment[en_US]=The Cross-Platform Pie Menu
+Terminal=false
+PrefersNonDefaultGPU=false
+Icon[en_US]=kando
+Type[en_US]=Application
+X-GNOME-Autostart-enabled=true
+NoDisplay=false
+Hidden=false
+X-GNOME-Autostart-Delay=0

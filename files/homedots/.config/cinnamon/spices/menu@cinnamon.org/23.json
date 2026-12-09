@@ -10,8 +10,8 @@
             "type": "page",
             "title": "Content",
             "sections": [
-                "content-places",
-                "content-content"
+                "content-content",
+                "content-places"
             ]
         },
         "appearance": {
@@ -73,7 +73,19 @@
                 "menu-label"
             ]
         },
+        "content-content": {
+            "type": "section",
+            "title": "Content",
+            "keys": [
+                "show-sidebar",
+                "show-avatar",
+                "show-favorites",
+                "show-recents",
+                "menu-editor-button"
+            ]
+        },
         "content-places": {
+            "dependency": "show-sidebar",
             "type": "section",
             "title": "Places",
             "keys": [
@@ -85,17 +97,6 @@
                 "show-pictures",
                 "show-videos",
                 "show-bookmarks"
-            ]
-        },
-        "content-content": {
-            "type": "section",
-            "title": "Content",
-            "keys": [
-                "show-sidebar",
-                "show-avatar",
-                "show-favorites",
-                "show-recents",
-                "menu-editor-button"
             ]
         }
     },
@@ -141,7 +142,7 @@
         "type": "switch",
         "default": true,
         "description": "Use symbolic icons for categories",
-        "value": true
+        "value": false
     },
     "category-icon-size": {
         "type": "spinbutton",
@@ -170,6 +171,7 @@
         "value": true
     },
     "show-avatar": {
+        "dependency": "show-sidebar",
         "type": "switch",
         "default": true,
         "description": "Avatar",
@@ -241,7 +243,7 @@
             "At the top": "top",
             "At the bottom": "bottom"
         },
-        "value": "bottom"
+        "value": "top"
     },
     "sidebar-icon-size": {
         "type": "spinbutton",
@@ -252,9 +254,10 @@
         "units": "px",
         "description": "Sidebar icon size",
         "dependency": "show-sidebar",
-        "value": 20
+        "value": 24.0
     },
     "sidebar-max-width": {
+        "dependency": "show-sidebar",
         "type": "spinbutton",
         "default": 180,
         "min": 130,
@@ -267,13 +270,13 @@
         "type": "switch",
         "default": true,
         "description": "Favorites",
-        "value": true
+        "value": false
     },
     "show-recents": {
         "type": "switch",
         "default": true,
         "description": "Recents",
-        "value": true
+        "value": false
     },
     "show-description": {
         "type": "switch",
@@ -333,12 +336,12 @@
     "popup-height": {
         "type": "generic",
         "default": 425,
-        "value": 728.8839721679688
+        "value": 566.6143188476562
     },
     "reset-menu-size-button": {
         "type": "button",
         "description": "Restore the menu to its original size",
         "callback": "_reset_menu_size"
     },
-    "__md5__": "d547bd350e46f51e2857281904144c9b"
+    "__md5__": "238425086ad940fd3c2a69d61ffe618c"
 }
