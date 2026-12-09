@@ -121,8 +121,6 @@ CopyFileTo /homedots/.config/zed/settings.json $HOME/.config/zed/settings.json 6
 CopyFileTo /homedots/.conkyrc $HOME/.conkyrc '' $USER $USER
 CopyFileTo /homedots/.editorconfig $HOME/.editorconfig 664 $USER $USER
 CopyFileTo /homedots/.ignore $HOME/.ignore '' $USER $USER
-CopyFileTo /homedots/.lmstudio/config-presets/custom\ sloth\ qwen3\ coder.preset.json $HOME/.lmstudio/config-presets/custom\ sloth\ qwen3\ coder.preset.json '' $USER $USER
-CopyFileTo /homedots/.lmstudio/settings.json $HOME/.lmstudio/settings.json '' $USER $USER
 CopyFileTo /homedots/.local/bin/csd-power-watch $HOME/.local/bin/csd-power-watch 755 $USER $USER
 CopyFileTo /homedots/.nv/nvidia-application-profiles-rc $HOME/.nv/nvidia-application-profiles-rc '' $USER $USER
 CopyFileTo /homedots/.pam_environment $HOME/.pam_environment '' $USER $USER

@@ -115,6 +115,7 @@ AddPackage linux-firmware-intel # Firmware files for Linux - Firmware for Intel 
 AddPackage linux-firmware-nvidia # Firmware files for Linux - Firmware for NVIDIA GPUs and SoCs
 AddPackage linux-firmware-realtek # Firmware files for Linux - Firmware for Realtek devices
 AddPackage linux-lts-headers # Headers and scripts for building modules for the LTS Linux kernel
+AddPackage llama-cpp # LLM inference in C/C++
 AddPackage lldb # Next generation, high-performance debugger
 AddPackage lostfiles # Find orphaned files not owned by any Arch packages
 AddPackage lsp-plugins-lv2 # Collection of open-source plugins - LV2

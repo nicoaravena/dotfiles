@@ -41,7 +41,6 @@ packages=(
     'kando-bin' # A pie menu for the desktop. It will be highly customizable and will allow you to create your own menus and actions.
     'lazybw-bin' # A keyboard-first terminal UI for the Bitwarden vault (static binary)
     'lightdm-settings' # A configuration tool for the LightDM display manager
-    'lmstudio-bin' # LM Studio - A desktop app for exploring and running large language models locally
     'mangojuice' # A convenient alternative to GOverlay for configuring MangoHud
     'mint-themes' # A collection of Mint themes.
     'mintlocale' # Language and locale selection tool

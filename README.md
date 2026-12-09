@@ -45,7 +45,6 @@ Each file is copied from `files/homedots/` to the same relative path in `$HOME`.
 | `.conkyrc` | `conky` |
 | `.editorconfig` | `neovim`, `zed` |
 | `.ignore` | `fd`, `ripgrep` |
-| `.lmstudio/config-presets/custom sloth qwen3 coder.preset.json`, `.lmstudio/settings.json` | `lmstudio-bin` |
 | `.nv/nvidia-application-profiles-rc` | `nvidia-settings` |
 | `.pam_environment` | `pam` |
 | `.zshenv`, `.zshrc` | `zsh` |
