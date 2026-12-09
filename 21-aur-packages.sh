@@ -37,7 +37,6 @@ packages=(
     'audiveris' # Music score OMR engine
     'chkrootkit' # Locally checks for signs of a rootkit
     'cinnamon-sounds' # Cinnamon desktop sounds extracted from Linuxmint (mint-artwork)
-    'clockenstein' # Calendar application with local, Google and CalDAV support
     'dell-command-configure' # Configure various BIOS features on Dell laptops
     'kando-bin' # A pie menu for the desktop. It will be highly customizable and will allow you to create your own menus and actions.
     'lazybw-bin' # A keyboard-first terminal UI for the Bitwarden vault (static binary)
@@ -51,8 +50,6 @@ packages=(
     'plusalator' # Fancy interactive C++17 calculator REPL
     'plymouth-theme-colorful-loop-git' # The plymouth theme collection by adi1090x
     'rustdesk-bin' # Yet another remote desktop software, written in Rust. Works out of the box, no configuration required.
-    'sable-bin' # A Matrix client
-    'unfold-xapp' # Archive Manager for Linux Desktops
     'vesktop' # A standalone Electron-based Discord app with Vencord & improved Linux support
     'vscodium-bin' # Binary releases of VS Code without MS branding/telemetry/licensing.
 )

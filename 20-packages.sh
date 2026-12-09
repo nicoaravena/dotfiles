@@ -29,6 +29,7 @@ AddPackage celluloid # Simple media player, a GTK frontend for mpv
 AddPackage cinnamon # Desktop environment which provides advanced innovative features and a traditional user experience
 AddPackage cinnamon-translations # Translations for Cinnamon and Nemo
 AddPackage clamav # Anti-virus toolkit for Unix
+AddPackage clockenstein # Calendar application for Linux desktops
 AddPackage conky # Light-weight system monitor for X, Wayland, and other things, too
 AddPackage cpio # A tool to copy files into or out of a cpio or tar archive
 AddPackage csvlens # Command line csv viewer
@@ -71,6 +72,7 @@ AddPackage git # the fast distributed version control system
 AddPackage glab # Cli tool to help work seamlessly with GitLab from the command line
 AddPackage glim # A TUI for monitoring GitLab CI/CD pipelines and projects
 AddPackage gnome-keyring # Stores passwords and encryption keys
+AddPackage gnome-online-accounts-gtk # GTK frontend for GNOME Online Accounts
 AddPackage gopls # Language server for Go programming language
 AddPackage gparted # A Partition Magic clone, frontend to GNU Parted
 AddPackage gst-plugin-pipewire # Multimedia graph framework - pipewire plugin
@@ -177,6 +179,7 @@ AddPackage rkhunter # Checks machines for the presence of rootkits and other unw
 AddPackage rsync # A fast and versatile file copying tool for remote and local files
 AddPackage rtkit # Realtime Policy and Watchdog Daemon
 AddPackage ruff # An extremely fast Python linter, written in Rust
+AddPackage sable # A matrix client with quality-of-life features, cosmetics, utilities and sheer usability
 AddPackage samurai # ninja-compatible build tool written in C
 AddPackage sassc # C implementation of Sass CSS preprocessor
 AddPackage scx-scheds # sched_ext schedulers and tools
@@ -186,6 +189,7 @@ AddPackage smartmontools # Control and monitor S.M.A.R.T. enabled ATA and SCSI H
 AddPackage sof-firmware # Sound Open Firmware
 AddPackage spotify-launcher # Client for spotify's apt repository in Rust for Arch Linux
 AddPackage steam # Valve's digital software delivery system
+AddPackage sticky # Sticky notes app for the Linux desktop
 AddPackage strace # A diagnostic, debugging and instructional userspace tracer
 AddPackage superlight # System monitor for Linux desktops
 AddPackage system-config-printer # A CUPS printer configuration tool and status applet
@@ -197,6 +201,7 @@ AddPackage texlive-fontsrecommended # TeX Live - Recommended fonts
 AddPackage texlive-latexextra # TeX Live - LaTeX additional packages
 AddPackage texlive-luatex # TeX Live - LuaTeX packages
 AddPackage texlive-xetex # TeX Live - XeTeX and packages
+AddPackage thingy # Application to quickly access recent and favorite documents
 AddPackage tk # A windowing toolkit for use with tcl
 AddPackage tldr # Command line client for tldr, a collection of simplified man pages.
 AddPackage tlp # Linux Advanced Power Management
@@ -213,6 +218,7 @@ AddPackage ttf-fira-code # Monospaced font with programming ligatures
 AddPackage ty # Extremely fast Python type checker and language server, written in Rust
 AddPackage ufw # Uncomplicated and easy to use CLI tool for managing a netfilter firewall
 AddPackage umu-launcher # The Unified Launcher for Windows Games on Linux, to run Proton with fixes outside of Steam
+AddPackage unfold # Archive manager for Linux desktops
 AddPackage unrar # The RAR uncompression program
 AddPackage uv # An extremely fast Python package installer and resolver written in Rust
 AddPackage v4l2loopback-dkms # v4l2-loopback device – module sources
@@ -224,6 +230,7 @@ AddPackage vkd3d # Direct3D 12 to Vulkan translation library By WineHQ
 AddPackage vulkan-tools # Vulkan tools and utilities
 AddPackage warehouse # Versatile toolbox for viewing Flatpak info, managing user data, and batch managing installed Flatpaks
 AddPackage warpinator # LAN file sender, send and receive files across the network
+AddPackage webapp-manager # Run websites as if they were apps
 AddPackage wine # A compatibility layer for running Windows programs
 AddPackage wine-gecko # Wine's built-in replacement for Microsoft's Internet Explorer
 AddPackage wine-mono # Wine's built-in replacement for Microsoft's .NET Framework
