@@ -1,0 +1,1061 @@
+{
+  "version": "3.0.1",
+  "menu": {
+    "root": {
+      "name": "Main Menu",
+      "icon": "cinnamon",
+      "iconTheme": "system",
+      "type": "root",
+      "activateWorkflow": {
+        "quickSelectKey": "Backspace",
+        "actions": [
+          {
+            "type": "close-menu"
+          }
+        ]
+      },
+      "children": [
+        {
+          "name": "Files",
+          "icon": "file-item.svg",
+          "iconTheme": "kando",
+          "type": "submenu",
+          "activateWorkflow": {
+            "quickSelectKey": "Backspace",
+            "actions": [
+              {
+                "type": "close-submenu"
+              }
+            ]
+          },
+          "children": [
+            {
+              "name": "Videos",
+              "icon": "video_library",
+              "iconTheme": "material-symbols-rounded",
+              "type": "button",
+              "selectWorkflow": {
+                "actions": [
+                  {
+                    "type": "open-file",
+                    "path": "/home/nicolas/Videos"
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "dev",
+              "icon": "code_blocks",
+              "iconTheme": "material-symbols-rounded",
+              "type": "button",
+              "selectWorkflow": {
+                "actions": [
+                  {
+                    "type": "open-file",
+                    "path": "/home/nicolas/dev"
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "storage",
+              "icon": "hard_drive",
+              "iconTheme": "material-symbols-rounded",
+              "type": "button",
+              "selectWorkflow": {
+                "actions": [
+                  {
+                    "type": "open-file",
+                    "path": "/mnt/storage"
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "Downloads",
+              "icon": "home",
+              "iconTheme": "material-symbols-rounded",
+              "type": "button",
+              "selectWorkflow": {
+                "actions": [
+                  {
+                    "type": "open-file",
+                    "path": "/home/nicolas/Downloads"
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "Pictures",
+              "icon": "photo_library",
+              "iconTheme": "material-symbols-rounded",
+              "type": "button",
+              "selectWorkflow": {
+                "actions": [
+                  {
+                    "type": "open-file",
+                    "path": "/home/nicolas/Pictures"
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "Downloads",
+              "icon": "download",
+              "iconTheme": "material-symbols-rounded",
+              "type": "button",
+              "selectWorkflow": {
+                "actions": [
+                  {
+                    "type": "open-file",
+                    "path": "/home/nicolas/Downloads"
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "Documents",
+              "icon": "file_copy",
+              "iconTheme": "material-symbols-rounded",
+              "type": "button",
+              "selectWorkflow": {
+                "actions": [
+                  {
+                    "type": "open-file",
+                    "path": "/home/nicolas/Documents"
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Apps",
+          "icon": "laptop",
+          "iconTheme": "system",
+          "type": "submenu",
+          "activateWorkflow": {
+            "quickSelectKey": "Backspace",
+            "actions": [
+              {
+                "type": "close-submenu"
+              }
+            ]
+          },
+          "children": [
+            {
+              "name": "Tools",
+              "icon": "workbench",
+              "iconTheme": "system",
+              "type": "submenu",
+              "activateWorkflow": {
+                "quickSelectKey": "Backspace",
+                "actions": [
+                  {
+                    "type": "close-submenu"
+                  }
+                ]
+              },
+              "children": [
+                {
+                  "name": "Dell Power Manager",
+                  "icon": "dell-powermanager",
+                  "iconTheme": "system",
+                  "type": "button",
+                  "selectWorkflow": {
+                    "actions": [
+                      {
+                        "type": "execute-command",
+                        "command": "dell-powermanager",
+                        "detached": true,
+                        "isolated": false
+                      },
+                      {
+                        "type": "close-menu"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "Helvum",
+                  "icon": "org.pipewire.Helvum",
+                  "iconTheme": "system",
+                  "type": "button",
+                  "selectWorkflow": {
+                    "actions": [
+                      {
+                        "type": "execute-command",
+                        "command": "helvum",
+                        "detached": true,
+                        "isolated": false
+                      },
+                      {
+                        "type": "close-menu"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "D-Spy",
+                  "icon": "org.gnome.dspy",
+                  "iconTheme": "system",
+                  "type": "button",
+                  "selectWorkflow": {
+                    "actions": [
+                      {
+                        "type": "execute-command",
+                        "command": "d-spy",
+                        "detached": true,
+                        "isolated": false
+                      },
+                      {
+                        "type": "close-menu"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "Easy Effects",
+                  "icon": "com.github.wwmm.easyeffects",
+                  "iconTheme": "system",
+                  "type": "button",
+                  "selectWorkflow": {
+                    "actions": [
+                      {
+                        "type": "execute-command",
+                        "command": "easyeffects",
+                        "detached": true,
+                        "isolated": false
+                      },
+                      {
+                        "type": "close-menu"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "dconf Editor",
+                  "icon": "ca.desrt.dconf-editor",
+                  "iconTheme": "system",
+                  "type": "button",
+                  "selectWorkflow": {
+                    "actions": [
+                      {
+                        "type": "execute-command",
+                        "command": "dconf-editor",
+                        "detached": true,
+                        "isolated": false
+                      },
+                      {
+                        "type": "close-menu"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "Firewall Configuration",
+                  "icon": "gufw",
+                  "iconTheme": "system",
+                  "type": "button",
+                  "selectWorkflow": {
+                    "actions": [
+                      {
+                        "type": "execute-command",
+                        "command": "gufw",
+                        "detached": true,
+                        "isolated": false
+                      },
+                      {
+                        "type": "close-menu"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "System Settings",
+                  "icon": "preferences-desktop",
+                  "iconTheme": "system",
+                  "type": "button",
+                  "selectWorkflow": {
+                    "actions": [
+                      {
+                        "type": "execute-command",
+                        "command": "env WEBKIT_DISABLE_COMPOSITING_MODE=1 cinnamon-settings",
+                        "detached": true,
+                        "isolated": false
+                      },
+                      {
+                        "type": "close-menu"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "BleachBit",
+                  "icon": "bleachbit",
+                  "iconTheme": "system",
+                  "type": "button",
+                  "selectWorkflow": {
+                    "actions": [
+                      {
+                        "type": "execute-command",
+                        "command": "bleachbit",
+                        "detached": true,
+                        "isolated": false
+                      },
+                      {
+                        "type": "close-menu"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Office",
+              "icon": "org.kde.basket",
+              "iconTheme": "system",
+              "type": "submenu",
+              "activateWorkflow": {
+                "quickSelectKey": "Backspace",
+                "actions": [
+                  {
+                    "type": "close-submenu"
+                  }
+                ]
+              },
+              "children": [
+                {
+                  "name": "LibreOffice Writer",
+                  "icon": "libreoffice-writer",
+                  "iconTheme": "system",
+                  "type": "button",
+                  "selectWorkflow": {
+                    "actions": [
+                      {
+                        "type": "execute-command",
+                        "command": "libreoffice --writer",
+                        "detached": true,
+                        "isolated": false
+                      },
+                      {
+                        "type": "close-menu"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "Calibre",
+                  "icon": "calibre-gui",
+                  "iconTheme": "system",
+                  "type": "button",
+                  "selectWorkflow": {
+                    "actions": [
+                      {
+                        "type": "execute-command",
+                        "command": "calibre --detach",
+                        "detached": true,
+                        "isolated": false
+                      },
+                      {
+                        "type": "close-menu"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "button",
+                  "name": "Calendar",
+                  "icon": "clockenstein-calendar",
+                  "iconTheme": "system",
+                  "selectWorkflow": {
+                    "actions": [
+                      {
+                        "type": "execute-command",
+                        "command": "clockenstein-calendar",
+                        "detached": true,
+                        "isolated": false
+                      },
+                      {
+                        "type": "close-menu"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "button",
+                  "name": "Library",
+                  "icon": "thingy",
+                  "iconTheme": "system",
+                  "selectWorkflow": {
+                    "actions": [
+                      {
+                        "type": "execute-command",
+                        "command": "thingy",
+                        "detached": true,
+                        "isolated": false
+                      },
+                      {
+                        "type": "close-menu"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "LibreOffice Calc",
+                  "icon": "libreoffice-calc",
+                  "iconTheme": "system",
+                  "type": "button",
+                  "selectWorkflow": {
+                    "actions": [
+                      {
+                        "type": "execute-command",
+                        "command": "libreoffice --calc",
+                        "detached": true,
+                        "isolated": false
+                      },
+                      {
+                        "type": "close-menu"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Sable",
+              "icon": "moe.sable.client",
+              "iconTheme": "system",
+              "type": "button",
+              "selectWorkflow": {
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "sable",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "GNU Image Manipulation Program",
+              "icon": "gimp",
+              "iconTheme": "system",
+              "type": "button",
+              "angle": 180,
+              "selectWorkflow": {
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "gimp-3.2",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "Internet",
+              "icon": "internet-archive",
+              "iconTheme": "system",
+              "type": "submenu",
+              "activateWorkflow": {
+                "quickSelectKey": "Backspace",
+                "actions": [
+                  {
+                    "type": "close-submenu"
+                  }
+                ]
+              },
+              "children": [
+                {
+                  "name": "Proton VPN",
+                  "icon": "proton-vpn-logo",
+                  "iconTheme": "system",
+                  "type": "button",
+                  "selectWorkflow": {
+                    "actions": [
+                      {
+                        "type": "execute-command",
+                        "command": "protonvpn-app",
+                        "detached": true,
+                        "isolated": false
+                      },
+                      {
+                        "type": "close-menu"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "RustDesk",
+                  "icon": "rustdesk",
+                  "iconTheme": "system",
+                  "type": "button",
+                  "selectWorkflow": {
+                    "actions": [
+                      {
+                        "type": "execute-command",
+                        "command": "rustdesk",
+                        "detached": true,
+                        "isolated": false
+                      },
+                      {
+                        "type": "close-menu"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "Deluge",
+                  "icon": "deluge",
+                  "iconTheme": "system",
+                  "type": "button",
+                  "selectWorkflow": {
+                    "actions": [
+                      {
+                        "type": "execute-command",
+                        "command": "deluge-gtk",
+                        "detached": true,
+                        "isolated": false
+                      },
+                      {
+                        "type": "close-menu"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Multimedia",
+              "icon": "multimedia",
+              "iconTheme": "system",
+              "type": "submenu",
+              "activateWorkflow": {
+                "quickSelectKey": "Backspace",
+                "actions": [
+                  {
+                    "type": "close-submenu"
+                  }
+                ]
+              },
+              "children": [
+                {
+                  "name": "Blender",
+                  "icon": "blender",
+                  "iconTheme": "system",
+                  "type": "button",
+                  "selectWorkflow": {
+                    "actions": [
+                      {
+                        "type": "execute-command",
+                        "command": "blender",
+                        "detached": true,
+                        "isolated": false
+                      },
+                      {
+                        "type": "close-menu"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "OBS Studio",
+                  "icon": "com.obsproject.Studio",
+                  "iconTheme": "system",
+                  "type": "button",
+                  "selectWorkflow": {
+                    "actions": [
+                      {
+                        "type": "execute-command",
+                        "command": "obs",
+                        "detached": true,
+                        "isolated": false
+                      },
+                      {
+                        "type": "close-menu"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "Flowblade Movie Editor",
+                  "icon": "io.github.jliljebl.Flowblade",
+                  "iconTheme": "system",
+                  "type": "button",
+                  "selectWorkflow": {
+                    "actions": [
+                      {
+                        "type": "execute-command",
+                        "command": "env SDL_VIDEODRIVER=x11 GDK_BACKEND=x11 flowblade",
+                        "detached": true,
+                        "isolated": false
+                      },
+                      {
+                        "type": "close-menu"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "Tenacity",
+                  "icon": "tenacity",
+                  "iconTheme": "system",
+                  "type": "button",
+                  "selectWorkflow": {
+                    "actions": [
+                      {
+                        "type": "execute-command",
+                        "command": "env UBUNTU_MENUPROXY=0 tenacity",
+                        "detached": true,
+                        "isolated": false
+                      },
+                      {
+                        "type": "close-menu"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "MuseScore Studio 4.7",
+                  "icon": "mscore",
+                  "iconTheme": "system",
+                  "type": "button",
+                  "selectWorkflow": {
+                    "actions": [
+                      {
+                        "type": "execute-command",
+                        "command": "mscore",
+                        "detached": true,
+                        "isolated": false
+                      },
+                      {
+                        "type": "close-menu"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "Audiveris",
+                  "icon": "audiveris",
+                  "iconTheme": "system",
+                  "type": "button",
+                  "selectWorkflow": {
+                    "actions": [
+                      {
+                        "type": "execute-command",
+                        "command": "/usr/bin/audiveris",
+                        "detached": true,
+                        "isolated": false
+                      },
+                      {
+                        "type": "close-menu"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "Inkscape",
+                  "icon": "org.inkscape.Inkscape",
+                  "iconTheme": "system",
+                  "type": "button",
+                  "selectWorkflow": {
+                    "actions": [
+                      {
+                        "type": "execute-command",
+                        "command": "inkscape",
+                        "detached": true,
+                        "isolated": false
+                      },
+                      {
+                        "type": "close-menu"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Vesktop",
+          "icon": "vesktop",
+          "iconTheme": "system",
+          "type": "button",
+          "selectWorkflow": {
+            "actions": [
+              {
+                "type": "execute-command",
+                "command": "/usr/bin/vesktop",
+                "detached": true,
+                "isolated": false
+              },
+              {
+                "type": "close-menu"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Spotify",
+          "icon": "com.spotify.Client",
+          "iconTheme": "system",
+          "type": "button",
+          "selectWorkflow": {
+            "actions": [
+              {
+                "type": "execute-command",
+                "command": "spotify-launcher",
+                "detached": true,
+                "isolated": false
+              },
+              {
+                "type": "close-menu"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Firefox Developer Edition",
+          "icon": "firefox-developer-edition",
+          "iconTheme": "system",
+          "type": "button",
+          "angle": 180,
+          "selectWorkflow": {
+            "actions": [
+              {
+                "type": "execute-command",
+                "command": "/usr/lib/firefox-developer-edition/firefox",
+                "detached": true,
+                "isolated": false
+              },
+              {
+                "type": "close-menu"
+              }
+            ]
+          }
+        },
+        {
+          "name": "LazyBW",
+          "icon": "bitwarden",
+          "iconTheme": "system",
+          "type": "button",
+          "selectWorkflow": {
+            "actions": [
+              {
+                "type": "execute-command",
+                "command": "kitty /usr/bin/lazybw",
+                "detached": true,
+                "isolated": false
+              },
+              {
+                "type": "close-menu"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Games",
+          "icon": "applications-games",
+          "iconTheme": "system",
+          "type": "submenu",
+          "activateWorkflow": {
+            "quickSelectKey": "Backspace",
+            "actions": [
+              {
+                "type": "close-submenu"
+              }
+            ]
+          },
+          "children": [
+            {
+              "name": "HELLDIVERS™ 2",
+              "icon": "steam_icon_553850",
+              "iconTheme": "system",
+              "type": "button",
+              "selectWorkflow": {
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "steam steam://rungameid/553850",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "Steam",
+              "icon": "steam",
+              "iconTheme": "system",
+              "type": "button",
+              "selectWorkflow": {
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "/usr/bin/steam",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "Everything is Crab",
+              "icon": "steam_icon_3526710",
+              "iconTheme": "system",
+              "type": "button",
+              "selectWorkflow": {
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "steam steam://rungameid/3526710",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "Valheim",
+              "icon": "steam_icon_892970",
+              "iconTheme": "system",
+              "type": "button",
+              "selectWorkflow": {
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "steam steam://rungameid/892970",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "Soulframe",
+              "icon": "/home/nicolas/Games/Soulframe/soulframe-icon-216.png",
+              "iconTheme": "base64",
+              "type": "button",
+              "selectWorkflow": {
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "steam steam://rungameid/13641075320520966144",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "Warframe",
+              "icon": "steam_icon_230410",
+              "iconTheme": "system",
+              "type": "button",
+              "selectWorkflow": {
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "steam steam://rungameid/230410",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Dev",
+          "icon": "terminal",
+          "iconTheme": "system",
+          "type": "submenu",
+          "activateWorkflow": {
+            "quickSelectKey": "Backspace",
+            "actions": [
+              {
+                "type": "close-submenu"
+              }
+            ]
+          },
+          "children": [
+            {
+              "name": "Zed",
+              "icon": "zed",
+              "iconTheme": "system",
+              "type": "button",
+              "selectWorkflow": {
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "zeditor",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "VSCodium",
+              "icon": "vscodium",
+              "iconTheme": "system",
+              "type": "button",
+              "selectWorkflow": {
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "/usr/bin/codium",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "Meld",
+              "icon": "org.gnome.Meld",
+              "iconTheme": "system",
+              "type": "button",
+              "selectWorkflow": {
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "meld",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "Podman Desktop",
+              "icon": "io.podman_desktop.PodmanDesktop",
+              "iconTheme": "system",
+              "type": "button",
+              "selectWorkflow": {
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "podman-desktop",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "DBeaver Community",
+              "icon": "dbeaver",
+              "iconTheme": "system",
+              "type": "button",
+              "selectWorkflow": {
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "dbeaver",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "Cartero",
+              "icon": "es.danirod.Cartero",
+              "iconTheme": "system",
+              "type": "button",
+              "selectWorkflow": {
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "/usr/bin/flatpak run --branch=stable --arch=x86_64 --command=cartero es.danirod.Cartero",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "shortcut": "Control+Shift+Space",
+    "shortcutID": "",
+    "useFixedPosition": false,
+    "fixedMenuPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchored": false,
+    "hoverMode": false,
+    "tags": [
+      "favs"
+    ]
+  }
+}

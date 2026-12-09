@@ -41,7 +41,6 @@
     "git.blame.editorDecoration.enabled": true,
     "git.blame.ignoreWhitespace": true,
     "ruff.format.backend": "uv",
-    "ruff.lineLength": 88,
     "npm.autoDetect": "off",
     "editor.minimap.scale": 2,
     "chat.agent.enabled": false,
@@ -75,5 +74,12 @@
     },
     "python.languageServer": "None",
     "explorer.confirmPasteNative": false,
-    "claudeCode.preferredLocation": "panel"
+    "go.testEnvFile": "${workspaceFolder}/.env",
+    "claudeCode.preferredLocation": "panel",
+    "claudeCode.useTerminal": true,
+    "vscode-just.runInTerminal": true,
+    "workbench.editorAssociations": {
+        "*.md": "vscode.markdown.editor"
+    },
+    "window.newWindowProfile": "Default"
 }

@@ -1,3 +1,4 @@
+CopyFile /etc/audit/auditd.conf
 CopyFile /etc/environment
 CopyFile /etc/default/earlyoom
 CopyFile /etc/locale.conf

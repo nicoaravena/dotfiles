@@ -37,7 +37,7 @@ function IgnorePathsExcept() {
 }
 
 etc_white_list=(
-    'audit/audit.conf'
+    'audit/auditd.conf'
     'default/*'
     'environment'
     'gamemode.ini'
@@ -74,6 +74,7 @@ usr_white_list=(
 IgnorePathsExcept /usr "${usr_white_list[@]}"
 
 home_white_list=(
+    '.aliasrc'
     '.agents/*'
     '.bashrc'
     '.bash_profile'
@@ -86,6 +87,7 @@ home_white_list=(
     '.config/cinnamon/spices/*'
     '.config/fastfetch/*'
     '.config/gamemode.ini'
+    '.config/helix/config.toml'
     '.config/kitty/*'
     '.config/MangoHud/*'
     '.config/nvim/lsp/*'
@@ -106,11 +108,10 @@ home_white_list=(
     '.config/zed/*'
     '.editorconfig'
     '.ignore'
-    '.lmstudio/config-presets/*'
-    '.lmstudio/settings.json'
     '.local/bin/csd-power-watch'
     '.nv/nvidia-application-profiles-rc'
     '.pam_environment'
+    '.presets/*'
     '.zshenv'
     '.zshrc'
 )

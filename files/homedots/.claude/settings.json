@@ -49,9 +49,7 @@
       "Bash(shellcheck:*)",
       "Bash(podman:*)",
       "Bash(docker:*)",
-      "Bash(kubectl:*)",
-      "Bash(helm:*)",
-      "Bash(terraform:*)"
+      "Bash(kubectl:*)"
     ],
     "defaultMode": "default"
   },
@@ -79,6 +77,10 @@
       }
     ]
   },
+  "worktree": {
+    "baseRef": "fresh"
+  },
+  "workflowKeywordTriggerEnabled": true,
   "enabledPlugins": {
     "claude-md-management@claude-plugins-official": true,
     "claude-security@claude-plugins-official": true,
@@ -91,6 +93,7 @@
     "gopls-lsp@claude-plugins-official": true,
     "pyright-lsp@claude-plugins-official": true
   },
+  "spinnerTipsEnabled": false,
   "effortLevel": "xhigh",
   "modelSettings": {
     "claude-opus-5-5": {
@@ -99,6 +102,12 @@
   },
   "awaySummaryEnabled": false,
   "autoUpdatesChannel": "stable",
-  "theme": "dark",
-  "switchModelsOnFlag": false
+  "tui": "fullscreen",
+  "theme": "custom:catppuccin-mocha",
+  "editorMode": "normal",
+  "verbose": true,
+  "autoCompactEnabled": true,
+  "switchModelsOnFlag": true,
+  "remoteControlAtStartup": false,
+  "inputNeededNotifEnabled": true
 }

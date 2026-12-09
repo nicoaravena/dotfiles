@@ -73,6 +73,7 @@ AddPackage glab # Cli tool to help work seamlessly with GitLab from the command 
 AddPackage glim # A TUI for monitoring GitLab CI/CD pipelines and projects
 AddPackage gnome-keyring # Stores passwords and encryption keys
 AddPackage gnome-online-accounts-gtk # GTK frontend for GNOME Online Accounts
+AddPackage google-cloud-cli # Command line tools for Google Cloud: gcloud and bq
 AddPackage gopls # Language server for Go programming language
 AddPackage gparted # A Partition Magic clone, frontend to GNU Parted
 AddPackage gst-plugin-pipewire # Multimedia graph framework - pipewire plugin
@@ -151,6 +152,7 @@ AddPackage oha # Ohayou(おはよう), HTTP load generator, inspired by rakyll/h
 AddPackage opencl-nvidia # OpenCL implemention for NVIDIA
 AddPackage opencode # The open source coding agent
 AddPackage openssh # SSH protocol implementation for remote login, command execution and file transfer
+AddPackage opentofu # Lets you declaratively manage your cloud infrastructure
 AddPackage oryx # A TUI for sniffing network traffic using eBPF
 AddPackage pacman-contrib # Contributed scripts and tools for pacman systems
 AddPackage papirus-icon-theme # Papirus icon theme
@@ -196,6 +198,7 @@ AddPackage superlight # System monitor for Linux desktops
 AddPackage system-config-printer # A CUPS printer configuration tool and status applet
 AddPackage tailscale # A mesh VPN that makes it easy to connect your devices, wherever they are.
 AddPackage tenacity # An easy-to-use multi-track audio editor and recorder, forked from Audacity
+AddPackage terraform # HashiCorp tool for building and updating infrastructure as code idempotently
 AddPackage tesseract-data-eng # Tesseract OCR data (eng)
 AddPackage tesseract-data-lat # Tesseract OCR data (lat)
 AddPackage texlive-fontsrecommended # TeX Live - Recommended fonts

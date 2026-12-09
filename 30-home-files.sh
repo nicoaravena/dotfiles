@@ -9,9 +9,11 @@ CreateDir $HOME/.config/cinnamon/spices/settings-example@cinnamon.org '' $USER $
 CreateDir $HOME/.config/obs-studio/basic/profiles/personal '' $USER $USER
 CreateDir $HOME/.config/obs-studio/basic/scenes '' $USER $USER
 CreateDir $HOME/.config/zed/themes '' $USER $USER
+CreateDir $HOME/.presets '' $USER $USER
 CreateFile $HOME/.config/vesktop/settings/quickCss.css '' $USER $USER > /dev/null
 
 CopyFileTo /homedots/.agents/AGENTS.md $HOME/.agents/AGENTS.md '' $USER $USER
+CopyFileTo /homedots/.aliasrc $HOME/.aliasrc 640 $USER $USER
 CopyFileTo /homedots/.bash_aliases $HOME/.bash_aliases '' $USER $USER
 CopyFileTo /homedots/.bash_profile $HOME/.bash_profile '' $USER $USER
 CopyFileTo /homedots/.bashrc $HOME/.bashrc '' $USER $USER
@@ -36,19 +38,19 @@ CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/launchers/steam.d
 CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/plug-ins/Animated-icons/Animated-icons.conf $HOME/.config/cairo-dock/themes/personal-custom/plug-ins/Animated-icons/Animated-icons.conf 755 $USER $USER
 CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/plug-ins/Clipper/Clipper.conf $HOME/.config/cairo-dock/themes/personal-custom/plug-ins/Clipper/Clipper.conf 755 $USER $USER
 CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/plug-ins/Dbus/Dbus.conf $HOME/.config/cairo-dock/themes/personal-custom/plug-ins/Dbus/Dbus.conf 755 $USER $USER
-CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/plug-ins/Folders/Folders.conf $HOME/.config/cairo-dock/themes/personal-custom/plug-ins/Folders/Folders.conf '' $USER $USER
-CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/plug-ins/GMenu/GMenu.conf $HOME/.config/cairo-dock/themes/personal-custom/plug-ins/GMenu/GMenu.conf 755 $USER $USER
-CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/plug-ins/Help/Help.conf $HOME/.config/cairo-dock/themes/personal-custom/plug-ins/Help/Help.conf 755 $USER $USER
-CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/plug-ins/Recent-Events/Recent-Events.conf $HOME/.config/cairo-dock/themes/personal-custom/plug-ins/Recent-Events/Recent-Events.conf 755 $USER $USER
-CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/plug-ins/Remote-Control/Remote-Control.conf $HOME/.config/cairo-dock/themes/personal-custom/plug-ins/Remote-Control/Remote-Control.conf 755 $USER $USER
 CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/plug-ins/dialog-rendering/dialog-rendering.conf $HOME/.config/cairo-dock/themes/personal-custom/plug-ins/dialog-rendering/dialog-rendering.conf 755 $USER $USER
 CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/plug-ins/dnd2share/dnd2share.conf $HOME/.config/cairo-dock/themes/personal-custom/plug-ins/dnd2share/dnd2share.conf 755 $USER $USER
 CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/plug-ins/drop_indicator/drop_indicator.conf $HOME/.config/cairo-dock/themes/personal-custom/plug-ins/drop_indicator/drop_indicator.conf 755 $USER $USER
+CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/plug-ins/Folders/Folders.conf $HOME/.config/cairo-dock/themes/personal-custom/plug-ins/Folders/Folders.conf '' $USER $USER
+CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/plug-ins/GMenu/GMenu.conf $HOME/.config/cairo-dock/themes/personal-custom/plug-ins/GMenu/GMenu.conf 755 $USER $USER
+CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/plug-ins/Help/Help.conf $HOME/.config/cairo-dock/themes/personal-custom/plug-ins/Help/Help.conf 755 $USER $USER
 CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/plug-ins/icon-effect/icon-effect.conf $HOME/.config/cairo-dock/themes/personal-custom/plug-ins/icon-effect/icon-effect.conf 755 $USER $USER
 CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/plug-ins/illusion/illusion.conf $HOME/.config/cairo-dock/themes/personal-custom/plug-ins/illusion/illusion.conf 755 $USER $USER
 CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/plug-ins/logout/logout.conf $HOME/.config/cairo-dock/themes/personal-custom/plug-ins/logout/logout.conf 755 $USER $USER
 CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/plug-ins/musicPlayer/musicPlayer.conf $HOME/.config/cairo-dock/themes/personal-custom/plug-ins/musicPlayer/musicPlayer.conf 755 $USER $USER
 CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/plug-ins/quick-browser/quick-browser.conf $HOME/.config/cairo-dock/themes/personal-custom/plug-ins/quick-browser/quick-browser.conf 755 $USER $USER
+CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/plug-ins/Recent-Events/Recent-Events.conf $HOME/.config/cairo-dock/themes/personal-custom/plug-ins/Recent-Events/Recent-Events.conf 755 $USER $USER
+CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/plug-ins/Remote-Control/Remote-Control.conf $HOME/.config/cairo-dock/themes/personal-custom/plug-ins/Remote-Control/Remote-Control.conf 755 $USER $USER
 CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/plug-ins/rendering/rendering.conf $HOME/.config/cairo-dock/themes/personal-custom/plug-ins/rendering/rendering.conf 755 $USER $USER
 CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/plug-ins/shortcuts/shortcuts.conf $HOME/.config/cairo-dock/themes/personal-custom/plug-ins/shortcuts/shortcuts.conf 755 $USER $USER
 CopyFileTo /homedots/.config/cairo-dock/themes/personal-custom/plug-ins/showDesktop/showDesktop.conf $HOME/.config/cairo-dock/themes/personal-custom/plug-ins/showDesktop/showDesktop.conf 755 $USER $USER
@@ -76,6 +78,7 @@ CopyFileTo /homedots/.config/fastfetch/all_defaults.jsonc $HOME/.config/fastfetc
 CopyFileTo /homedots/.config/fastfetch/config.jsonc $HOME/.config/fastfetch/config.jsonc '' $USER $USER
 CopyFileTo /homedots/.config/fastfetch/salute.jsonc $HOME/.config/fastfetch/salute.jsonc '' $USER $USER
 CopyFileTo /homedots/.config/gamemode.ini $HOME/.config/gamemode.ini '' $USER $USER
+CopyFileTo /homedots/.config/helix/config.toml $HOME/.config/helix/config.toml '' $USER $USER
 CopyFileTo /homedots/.config/kitty/font.conf $HOME/.config/kitty/font.conf '' $USER $USER
 CopyFileTo /homedots/.config/kitty/keymap.conf $HOME/.config/kitty/keymap.conf '' $USER $USER
 CopyFileTo /homedots/.config/kitty/kitty.conf $HOME/.config/kitty/kitty.conf '' $USER $USER
@@ -102,16 +105,19 @@ CopyFileTo /homedots/.config/nvim/lua/plugins/tree-sitter.lua $HOME/.config/nvim
 CopyFileTo /homedots/.config/nvim/lua/plugins/which-key.lua $HOME/.config/nvim/lua/plugins/which-key.lua '' $USER $USER
 CopyFileTo /homedots/.config/obs-studio/basic/profiles/personal/basic.ini $HOME/.config/obs-studio/basic/profiles/personal/basic.ini '' $USER $USER
 CopyFileTo /homedots/.config/obs-studio/basic/scenes/ProtonGaming.json $HOME/.config/obs-studio/basic/scenes/ProtonGaming.json '' $USER $USER
-CopyFileTo /homedots/.config/opencode/opencode.jsonc $HOME/.config/opencode/opencode.jsonc '' $USER $USER
 CopyFileTo /homedots/.config/opencode/cli.json $HOME/.config/opencode/cli.json '' $USER $USER
+CopyFileTo /homedots/.config/opencode/cli.json $HOME/.config/opencode/cli.json 600 $USER $USER
+CopyFileTo /homedots/.config/opencode/opencode.jsonc $HOME/.config/opencode/opencode.jsonc '' $USER $USER
 CopyFileTo /homedots/.config/protonfixes/config.ini $HOME/.config/protonfixes/config.ini '' $USER $USER
 CopyFileTo /homedots/.config/Proton/VPN/settings.json $HOME/.config/Proton/VPN/settings.json '' $USER $USER
 CopyFileTo /homedots/.config/systemd/user/csd-power-watch.service $HOME/.config/systemd/user/csd-power-watch.service '' $USER $USER
 CopyFileTo /homedots/.config/vesktop/settings.json $HOME/.config/vesktop/settings.json '' $USER $USER
 CopyFileTo /homedots/.config/vesktop/settings/settings.json $HOME/.config/vesktop/settings/settings.json '' $USER $USER
+CopyFileTo /homedots/.config/vesktop/settings/settings.json $HOME/.config/vesktop/settings/settings.json '' $USER $USER
 CopyFileTo /homedots/.config/vesktop/themes/mocha-default.theme.css $HOME/.config/vesktop/themes/mocha-default.theme.css '' $USER $USER
 CopyFileTo /homedots/.config/vesktop/themes/mocha-mauve.theme.css $HOME/.config/vesktop/themes/mocha-mauve.theme.css '' $USER $USER
 CopyFileTo /homedots/.config/VSCodium/User/settings.json $HOME/.config/VSCodium/User/settings.json '' $USER $USER
+CopyFileTo /homedots/.config/VSCodium/User/settings.json $HOME/.config/VSCodium/User/settings.json 640 $USER $USER
 CopyFileTo /homedots/.config/wireplumber/wireplumber.conf.d/10-disable-camera.conf $HOME/.config/wireplumber/wireplumber.conf.d/10-disable-camera.conf '' $USER $USER
 CopyFileTo /homedots/.config/wireplumber/wireplumber.conf.d/11-bluetooth-policy.conf $HOME/.config/wireplumber/wireplumber.conf.d/11-bluetooth-policy.conf '' $USER $USER
 CopyFileTo /homedots/.config/wireplumber/wireplumber.conf.d/51-bluez-rules.conf $HOME/.config/wireplumber/wireplumber.conf.d/51-bluez-rules.conf '' $USER $USER
@@ -124,6 +130,9 @@ CopyFileTo /homedots/.ignore $HOME/.ignore '' $USER $USER
 CopyFileTo /homedots/.local/bin/csd-power-watch $HOME/.local/bin/csd-power-watch 755 $USER $USER
 CopyFileTo /homedots/.nv/nvidia-application-profiles-rc $HOME/.nv/nvidia-application-profiles-rc '' $USER $USER
 CopyFileTo /homedots/.pam_environment $HOME/.pam_environment '' $USER $USER
+CopyFileTo /homedots/.presets/kando-main-menu.json $HOME/.presets/kando-main-menu.json 640 $USER $USER
+CopyFileTo /homedots/.presets/obs-custom-scene.json $HOME/.presets/obs-custom-scene.json '' $USER $USER
+CopyFileTo /homedots/.presets/personal-easyeffects.json $HOME/.presets/personal-easyeffects.json '' $USER $USER
 CopyFileTo /homedots/.zshenv $HOME/.zshenv '' $USER $USER
 CopyFileTo /homedots/.zshrc $HOME/.zshrc '' $USER $USER
 
@@ -229,7 +238,8 @@ SetFileProperty $HOME/.config/cinnamon group $USER
 SetFileProperty $HOME/.config/cinnamon owner $USER
 SetFileProperty $HOME/.config/fastfetch group $USER
 SetFileProperty $HOME/.config/fastfetch owner $USER
-SetFileProperty $HOME/.config group $USER
+SetFileProperty $HOME/.config/helix group $USER
+SetFileProperty $HOME/.config/helix owner $USER
 SetFileProperty $HOME/.config/kitty group $USER
 SetFileProperty $HOME/.config/kitty owner $USER
 SetFileProperty $HOME/.config/kitty/pushendonut.gif mode 755
@@ -266,6 +276,10 @@ SetFileProperty $HOME/.config/Proton owner $USER
 SetFileProperty $HOME/.config/Proton/VPN group $USER
 SetFileProperty $HOME/.config/Proton/VPN mode 700
 SetFileProperty $HOME/.config/Proton/VPN owner $USER
+SetFileProperty $HOME/.config/systemd/user group $USER
+SetFileProperty $HOME/.config/systemd/user owner $USER
+SetFileProperty $HOME/.config/systemd group $USER
+SetFileProperty $HOME/.config/systemd owner $USER
 SetFileProperty $HOME/.config/vesktop group $USER
 SetFileProperty $HOME/.config/vesktop mode 700
 SetFileProperty $HOME/.config/vesktop owner $USER
@@ -283,14 +297,17 @@ SetFileProperty $HOME/.config/wireplumber/wireplumber.conf.d group $USER
 SetFileProperty $HOME/.config/wireplumber/wireplumber.conf.d owner $USER
 SetFileProperty $HOME/.config/zed group $USER
 SetFileProperty $HOME/.config/zed owner $USER
+SetFileProperty $HOME/.config group $USER
 SetFileProperty $HOME/.config owner $USER
-SetFileProperty $HOME/.lmstudio/config-presets group $USER
-SetFileProperty $HOME/.lmstudio/config-presets owner $USER
-SetFileProperty $HOME/.lmstudio group $USER
-SetFileProperty $HOME/.lmstudio owner $USER
+SetFileProperty $HOME/.local/bin group $USER
+SetFileProperty $HOME/.local/bin owner $USER
+SetFileProperty $HOME/.local group $USER
+SetFileProperty $HOME/.local owner $USER
 SetFileProperty $HOME/.nv group $USER
 SetFileProperty $HOME/.nv mode 700
 SetFileProperty $HOME/.nv owner $USER
+SetFileProperty $HOME/.presets group $USER
+SetFileProperty $HOME/.presets owner $USER
 SetFileProperty $HOME group $USER
 SetFileProperty $HOME mode 710
 SetFileProperty $HOME owner $USER

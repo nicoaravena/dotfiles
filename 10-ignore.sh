@@ -18,7 +18,7 @@ ignore_paths=(
 )
 
 function IgnoreAllPackages() {
-    mapfile -t ignore_foreign_packages < <(pacman -Qqm)
+    mapfile -t ignore_foreign_packages < <(pacman -Qqm) # aur
     #mapfile -t ignore_packages < <(pacman -Qqn)
 }
 
@@ -31,5 +31,6 @@ IgnorePath '/etc/ca-certificates/*'
 IgnorePath '/etc/libvirt/*'
 IgnorePath '/etc/fonts/*'
 IgnorePath "$HOME/.config/MangoHud/MangoHud.conf"
+IgnorePath '*.bak'
 
 IgnoreAllPackages

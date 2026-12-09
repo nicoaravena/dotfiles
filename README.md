@@ -23,7 +23,6 @@ Each file is copied from `files/homedots/` to the same relative path in `$HOME`.
 | `.config/autostart/com.github.wwmm.easyeffects.desktop` | `easyeffects` |
 | `.config/autostart/conky-1.desktop` | `conky` |
 | `.config/autostart/firefox-developer-edition.desktop` | `firefox-developer-edition` |
-| `.config/autostart/proton-pass.desktop` | `proton-pass-bin` |
 | `.config/autostart/proton.vpn.app.gtk.desktop` | `proton-vpn-gtk-app` |
 | `.config/autostart/zeitgeist-datahub.desktop` | `zeitgeist` (required by `cairo-dock-plug-ins`) |
 | `.config/cairo-dock/themes/personal-custom/**` | `cairo-dock`, `cairo-dock-plug-ins` |

@@ -1,12 +1,17 @@
 {
   "$schema": "https://opencode.ai/v2/cli.json",
   "theme": {
-    "name": "system"
+    "name": "system",
+    "mode": "system"
   },
   "session": {
     "markdown": "rendered",
     "thinking": "show",
-    "grouping": "auto"
+    "grouping": "auto",
+    "scrollbar": true,
+    "sidebar": "auto",
+    "permissions": "prompt",
+    "verbosity": "low"
   },
   "attention": {
     "notifications": true
@@ -14,5 +19,8 @@
   "terminal": {
     "title": true
   },
-  "animations": true
+  "animations": true,
+  "tabs": {
+    "mode": "auto"
+  }
 }

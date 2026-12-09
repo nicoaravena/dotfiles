@@ -2,4 +2,5 @@
 .steam/
 .var/
 proc/
-
+__pycache__/
+*.pyc
