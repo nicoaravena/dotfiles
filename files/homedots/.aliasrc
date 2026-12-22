@@ -26,3 +26,6 @@ fi
 alias cdd='cd ~/dev'
 alias cddn='cd ~/dev/nicoaravena'
 
+if [[ -z $(command -v python) ]]; then
+  alias python="$(command -v python3)"
+fi

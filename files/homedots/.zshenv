@@ -12,7 +12,7 @@ export EDITOR='helix'
 export GAMEMODERUNEXEC="env MANGOHUD=1 __NV_PRIME_RENDER_OFFLOAD=1 __VK_LAYER_NV_optimus=NVIDIA_only __GLX_VENDOR_LIBRARY_NAME=nvidia"
 
 export SYSTEMD_LESS=FRXMK
-RPROMPT="%{$bg%}%T%{$fg%}"
+RPROMPT="%F{$fg[grey]%}% $(echo '\ue0b2')%F{white}%K{$bg[grey]%} %T %{$reset_color%}%"
 
 # load cargo env
 if [[ -f $(which cargo) ]] && [[ -f "$HOME/.cargo/env" ]]; then

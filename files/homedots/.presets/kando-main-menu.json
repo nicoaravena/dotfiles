@@ -81,15 +81,15 @@
               }
             },
             {
-              "name": "Downloads",
+              "type": "button",
+              "name": "home",
               "icon": "home",
               "iconTheme": "material-symbols-rounded",
-              "type": "button",
               "selectWorkflow": {
                 "actions": [
                   {
                     "type": "open-file",
-                    "path": "/home/nicolas/Downloads"
+                    "path": "/home/nicolas"
                   },
                   {
                     "type": "close-menu"
@@ -385,10 +385,10 @@
                   }
                 },
                 {
-                  "type": "button",
                   "name": "Calendar",
                   "icon": "clockenstein-calendar",
                   "iconTheme": "system",
+                  "type": "button",
                   "selectWorkflow": {
                     "actions": [
                       {
@@ -404,10 +404,10 @@
                   }
                 },
                 {
-                  "type": "button",
                   "name": "Library",
                   "icon": "thingy",
                   "iconTheme": "system",
+                  "type": "button",
                   "selectWorkflow": {
                     "actions": [
                       {

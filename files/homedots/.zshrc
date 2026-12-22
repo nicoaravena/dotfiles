@@ -7,7 +7,7 @@ zstyle ':omz:update' frequency 13
 DISABLE_MAGIC_FUNCTIONS="true"
 COMPLETION_WAITING_DOTS="true"
 HIST_STAMPS="yyyy-mm-dd"
-plugins=(battery colored-man-pages colorize fancy-ctrl-z history kitty sudo uv)
+plugins=(colored-man-pages colorize fancy-ctrl-z history kitty sudo uv z)
 source $ZSH/oh-my-zsh.sh
 
 autoload -Uz chpwd_recent_dirs cdr add-zsh-hook

@@ -50,7 +50,6 @@
     "terminal.integrated.fontLigatures.enabled": true,
     "editor.fontFamily": "'Fira Code Retina', monospace",
     "editor.wordWrap": "wordWrapColumn",
-    "files.autoSave": "onFocusChange",
     "editor.fontLigatures": true,
     "telemetry.feedback.enabled": false,
     "workbench.activityBar.compact": true,
@@ -78,8 +77,9 @@
     "claudeCode.preferredLocation": "panel",
     "claudeCode.useTerminal": true,
     "vscode-just.runInTerminal": true,
-    "workbench.editorAssociations": {
-        "*.md": "vscode.markdown.editor"
-    },
-    "window.newWindowProfile": "Default"
+    "window.newWindowProfile": "Default",
+    "editor.textMateWebAssembly": true,
+    "multiDiffEditor.experimental.variant": "cards",
+    "workbench.editor.experimental.emptyEditorHintActions": true,
+    "files.autoSave": "afterDelay",
 }
