@@ -33,6 +33,7 @@ AddPackage clockenstein # Calendar application for Linux desktops
 AddPackage conky # Light-weight system monitor for X, Wayland, and other things, too
 AddPackage cpio # A tool to copy files into or out of a cpio or tar archive
 AddPackage csvlens # Command line csv viewer
+AddPackage cups # OpenPrinting CUPS - daemon package
 AddPackage d2 # A modern diagram scripting language that turns text to diagrams
 AddPackage dbeaver # Free universal SQL Client for developers and database administrators (community edition)
 AddPackage dconf-editor # GSettings editor for GNOME
@@ -79,6 +80,7 @@ AddPackage gparted # A Partition Magic clone, frontend to GNU Parted
 AddPackage gst-plugin-pipewire # Multimedia graph framework - pipewire plugin
 AddPackage gst-plugins-good # Multimedia graph framework - good plugins
 AddPackage gufw # Uncomplicated way to manage your Linux firewall
+AddPackage gutenprint # Top quality printer drivers for POSIX systems
 AddPackage gvfs-smb # Virtual filesystem implementation for GIO - SMB/CIFS backend (Windows file sharing)
 AddPackage helix # A post-modern modal text editor
 AddPackage helvum # GTK patchbay for PipeWire
