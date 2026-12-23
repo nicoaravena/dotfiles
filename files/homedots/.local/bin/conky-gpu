@@ -1,0 +1,70 @@
+#!/usr/bin/env bash
+# Print one NVIDIA GPU metric for conky, on X11 and Wayland alike.
+#
+# conky's ${nvidia ...} variables read the NV-CONTROL X extension, which only
+# NVIDIA's Xorg driver provides: under Wayland (XWayland) it is absent and they
+# fail with "NV-CONTROL X extension not present". This reads the same data from
+# NVML via nvidia-smi instead. All fields come from a single query cached for
+# CONKY_GPU_MAX_AGE seconds, so a conky refresh asking for ten fields runs
+# nvidia-smi once.
+#
+# Usage:  conky-gpu FIELD            in conky: ${execi 2 conky-gpu temp}
+# Fields: name driver gpufreq gpufreqmax memfreq memfreqmax mem memtotal
+#         memperc temp power powerlimit   (clocks MHz, memory MiB, power W)
+# Exit:   0 value printed ("N/A" when nvidia-smi fails), 2 usage error
+#
+# Env: CONKY_GPU_MAX_AGE  cache lifetime in seconds (default 2)
+#      CONKY_GPU_SMI      nvidia-smi command (default nvidia-smi; for tests)
+
+set -u
+
+query='name,driver_version,clocks.gr,clocks.max.gr,clocks.mem,clocks.max.mem,memory.used,memory.total,temperature.gpu,power.draw,power.default_limit'
+fields=(name driver gpufreq gpufreqmax memfreq memfreqmax mem memtotal temp power powerlimit)
+max_age="${CONKY_GPU_MAX_AGE:-2}"
+smi="${CONKY_GPU_SMI:-nvidia-smi}"
+cache="${XDG_RUNTIME_DIR:-/tmp}/conky-gpu.csv"
+
+usage() {
+    printf 'usage: conky-gpu FIELD\nfields: %s memperc\n' "${fields[*]}" >&2
+    exit 2
+}
+
+refresh() { # one nvidia-smi query, swapped in atomically so parallel callers never read a partial file
+    local tmp
+    tmp=$(mktemp "$cache.XXXXXX") || return 1
+    if "$smi" --query-gpu="$query" --format=csv,noheader,nounits >"$tmp" 2>/dev/null && [[ -s $tmp ]]; then
+        mv -f "$tmp" "$cache"
+    else
+        rm -f "$tmp"
+        return 1
+    fi
+}
+
+column_of() { # 1-based CSV column of field $1, or nothing
+    local i
+    for i in "${!fields[@]}"; do
+        [[ ${fields[i]} == "$1" ]] && { echo $((i + 1)); return; }
+    done
+}
+
+# awk, not bash printf: rounding must ignore a comma-decimal LC_NUMERIC (e.g. es_CL)
+print_field() { # $1 column, $2 "round" to round numeric values to an integer
+    awk -F', ' -v c="$1" -v round="${2:-}" 'NR == 1 {
+        if (round && $c ~ /^[0-9]+(\.[0-9]+)?$/) printf "%.0f\n", $c; else print $c
+    }' "$cache"
+}
+
+(($# == 1)) || usage
+field=$1
+col=$(column_of "$field")
+[[ -n $col || $field == memperc ]] || usage
+
+if [[ ! -s $cache ]] || (($(date +%s) - $(stat -c %Y "$cache") >= max_age)); then
+    refresh || { echo 'N/A'; exit 0; }
+fi
+
+case $field in
+memperc) awk -F', ' 'NR == 1 { if ($8 > 0) printf "%.0f\n", $7 * 100 / $8; else print "N/A" }' "$cache" ;;
+temp) print_field "$col" round ;;
+*) print_field "$col" ;;
+esac

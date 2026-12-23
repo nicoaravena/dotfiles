@@ -99,14 +99,14 @@ ${color2}C15 ${alignc}${font1} ${goto 60} ${freq_g 14}${color5}GHz ${goto 130} $
 # NVIDIA
 ${font2}${color1}NVIDIA ${color5}${hr 2}${font0}${color}
 ${voffset -15}
-${alignr}${color4}${nvidia modelname}${color}
-${alignr}${color4}v${nvidia driverversion}${color}
+${alignr}${color4}${execi 60 conky-gpu name}${color}
+${alignr}${color4}v${execi 60 conky-gpu driver}${color}
 ${voffset -15}
-${font1}${color2}GPU Speed${color3} ${font0}${alignr}${nvidia gpufreq}${color4}/${color}${nvidia gpufreqmax} ${color5}MHz${font0}${color}
-${font1}${color2}MEM Clock${color3}${font0}${alignr}${nvidia memfreq}${color4}/${color}${nvidia memfreqmax} ${color5}MHz${font0}${color}
-${font1}${color2}MEM${color3}${font0}${alignr}${font0}${alignr}${nvidia mem}${color4}/${color}${nvidia memtotal} ${color5}GB ${color4}[${nvidia memperc}%]${font0}${color}
-${font1}${color2}POWER${color3} ${font0}${alignr}${exec nvidia-smi --query-gpu power.draw --format csv,noheader}${color4}/${color}${exec nvidia-smi --query-gpu power.default_limit --format csv,noheader}${font0}${color}
-${font1}${color2}TEMPERATURE${color3} ${font0}${alignr}${nvidia temp}${color5}°C${font0}${color}
+${font1}${color2}GPU Speed${color3} ${font0}${alignr}${execi 2 conky-gpu gpufreq}${color4}/${color}${execi 60 conky-gpu gpufreqmax} ${color5}MHz${font0}${color}
+${font1}${color2}MEM Clock${color3}${font0}${alignr}${execi 2 conky-gpu memfreq}${color4}/${color}${execi 60 conky-gpu memfreqmax} ${color5}MHz${font0}${color}
+${font1}${color2}MEM${color3}${font0}${alignr}${font0}${alignr}${execi 2 conky-gpu mem}${color4}/${color}${execi 60 conky-gpu memtotal} ${color5}MiB ${color4}[${execi 2 conky-gpu memperc}%]${font0}${color}
+${font1}${color2}POWER${color3} ${font0}${alignr}${execi 2 conky-gpu power}${color4}/${color}${execi 60 conky-gpu powerlimit} ${color5}W${font0}${color}
+${font1}${color2}TEMPERATURE${color3} ${font0}${alignr}${execi 2 conky-gpu temp}${color5}°C${font0}${color}
 # NETWORK
 ${font2}${color1}NETWORK ${color5}${hr 2}${font0}${color}
 ${voffset -15}
