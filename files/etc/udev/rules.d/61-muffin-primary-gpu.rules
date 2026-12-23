@@ -1,0 +1,2 @@
+# Make muffin (Cinnamon Wayland) render on the NVIDIA GPU, which drives the external HDMI
+SUBSYSTEM=="drm", KERNEL=="card*", KERNELS=="0000:01:00.0", TAG+="muffin-device-preferred-primary"
